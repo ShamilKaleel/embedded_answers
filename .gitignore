@@ -1,0 +1,14 @@
+# Ignore all files by default
+*
+
+# Allow directories to be traversed (essential for searching subfolders)
+!*/
+
+# Whitelist all Markdown files
+!*.md
+
+# Whitelist all PDF files
+!*.pdf
+
+# Whitelist the .gitignore file itself
+!.gitignore
